@@ -19,7 +19,7 @@ body{
   list-style: none;
   display: flex;
   justify-content: space-around;
-  gap: 20px;
+  gap: 40px;
 }
 
 .nav-link li a{
@@ -48,3 +48,34 @@ body{
 .head:hover {
   color: aqua;
 }
+
+/* ----------- RESPONSIVE NAVBAR (PHONE) -----------*/
+ @media (max-width: 600px) {
+  
+.nav{
+  justify-content: space-between;
+  padding: 5px;
+}
+
+.nav-link li a{
+  gap: 3px;
+  font-size: 10px;
+}
+
+.nav-link{
+  gap: 16px;
+
+}
+
+.head{
+  font: bold;
+  font-size: 16px;
+  padding: 5px;
+}
+
+.btn{
+  font-size: 10px;
+  padding: 5px 3px;
+}
+
+ }
